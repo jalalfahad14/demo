@@ -1,0 +1,10 @@
+h1 {
+  color: #00539f; /* Blue heading */
+  text-align: center; /* Center align text */
+  font-size: 32px; /* Large font size */
+}
+
+p {
+  font-size: 16px; /* Standard text size */
+  line-height: 1.6; /* Adds line spacing for readability */
+}
